@@ -32,6 +32,6 @@ Craig Thomas Ellrod is the original inventor and author of the Proof Protocol (O
 
 ## License
 
-Licensed under the Proof Protocol License 1.1 (LICENSE.md). Specification text is CC-BY-4.0 (LICENSE-CC-BY-4.0.md). Software is proprietary to Craig Thomas Ellrod.
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See LICENSE.md. CC BY 4.0 grants no patent or trademark rights; see PATENT-SCHEDULE.md and TRADEMARKS.md.
 
 Copyright (c) 2026 Craig Thomas Ellrod.

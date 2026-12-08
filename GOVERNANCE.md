@@ -18,4 +18,4 @@ This repository is independent of the Agentic Commerce Protocol project. Any tex
 
 ## Ethics
 
-The Proof Economy Code of Ethics (ETHICS.md) governs everyone who maintains, funds, reviews or relies on this work. LICENSE.md Part C8 enforces it.
+The Proof Economy Code of Ethics (ETHICS.md) governs everyone who maintains, funds, reviews or relies on this work.

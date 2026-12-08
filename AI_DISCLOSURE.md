@@ -51,3 +51,7 @@ Machine-readable form: [ai_disclosure.json](ai_disclosure.json), conforming to P
 - Error codes
 - EfficacyClaim field set
 - Two-part SEP framing
+
+## 2026-12-07: License
+
+The license references in this repository were edited with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed them. LICENSE.md is the unmodified CC BY 4.0 legal code.

@@ -6,7 +6,7 @@ version: 0.1.0
 date: 2026-11-05
 author: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666)
 licensor: Craig Thomas Ellrod (Proof Protocol)
-license: Proof Protocol License 1.1 (spec text CC BY 4.0)
+license: CC-BY-4.0
 extension_name: proof
 binds_to: ACP 2026-04-17 (Product Feeds, Extensions Framework, Capability Negotiation, Agentic Checkout, Webhooks)
 depends_on: [PP-SPEC-077, PP-SPEC-081, PP-SPEC-102]
